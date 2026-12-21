@@ -3,356 +3,204 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Taresa Nephew</title>
-<meta name="description" content="Taresa Nephew is a product and program leader whose career spans energy and utilities, cloud infrastructure, and public-sector technology.">
-<style>
-  :root {
-    --bg: #faf7f2;
-    --text: #1a1a1a;
-    --muted: #5f5a52;
-    --line: #e3dccf;
-    --accent: #b4472b;
-    --accent-dark: #8f3720;
-  }
-  * { box-sizing: border-box; }
-  html { -webkit-text-size-adjust: 100%; }
-  body {
-    margin: 0;
-    background: var(--bg);
-    color: var(--text);
-    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-    font-size: 1.0625rem;
-    line-height: 1.65;
-  }
-  .wrap { max-width: 680px; margin: 0 auto; padding: 0 24px; }
-  section, header, footer { padding: 64px 0; }
-  header { padding-top: 88px; }
-  h1 {
-    font-size: clamp(2.1rem, 7vw, 3.5rem);
-    line-height: 1.12;
-    letter-spacing: -0.02em;
-    margin: 0 0 28px;
-    font-weight: 700;
-  }
-  h2 {
-    font-size: 0.8rem;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
-    color: var(--accent);
-    margin: 0 0 20px;
-    font-weight: 700;
-  }
-  p { margin: 0 0 1em; }
-  p:last-child { margin-bottom: 0; }
-  a { color: var(--accent); }
-  a:hover { color: var(--accent-dark); }
-  a:focus-visible, .btn:focus-visible { outline: 3px solid var(--text); outline-offset: 3px; }
-  .btn {
-    display: inline-flex;
-    align-items: center;
-    min-height: 48px;
-    padding: 0 26px;
-    margin-top: 12px;
-    background: var(--accent);
-    color: #fff;
-    text-decoration: none;
-    font-weight: 600;
-    border-radius: 999px;
-  }
-  .btn:hover { background: var(--accent-dark); color: #fff; }
-  .tags, .creds { list-style: none; margin: 24px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
-  .tags { gap: 10px 8px; }
-  .tags li {
-    border: 1px solid var(--accent);
-    color: var(--accent-dark);
-    border-radius: 999px;
-    padding: 4px 14px;
-    font-size: 0.9rem;
-  }
-  .tags button {
-    position: relative;
-    font: inherit;
-    font-size: 0.9rem;
-    line-height: 1.65;
-    color: var(--accent-dark);
-    background: transparent;
-    border: 1px solid var(--accent);
-    border-radius: 999px;
-    padding: 4px 14px;
-    cursor: pointer;
-    transition: background-color .2s, color .2s;
-  }
-  .tags button::after { content: ""; position: absolute; inset: -5px -2px; }
-  .tags button:focus-visible { outline: 3px solid var(--text); outline-offset: 3px; }
-  .tags button:hover, .tags button[aria-expanded="true"] { background: var(--accent); color: #fff; }
-  .tagbox { margin-top: 24px; }
-  .tagbox .tags { margin-top: 0; }
-  .evidence {
-    margin-top: 16px;
-    padding: 18px 22px;
-    border: 1px solid var(--line);
-    border-left: 3px solid var(--accent);
-    border-radius: 12px;
-    background: #fffdf9;
-    color: var(--muted);
-    font-size: 0.98rem;
-    animation: fadein .25s ease;
-  }
-  .evidence[hidden] { display: none; }
-  .proof { margin: 24px 0 0; }
-  .proof dt { font-weight: 600; margin-top: 14px; }
-  .proof dd { margin: 2px 0 0; color: var(--muted); font-size: 0.98rem; }
-  .js .proof { display: none; }
-  @keyframes fadein { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: none; } }
-  .creds { gap: 6px 10px; }
-  .creds li { color: var(--muted); font-size: 0.92rem; }
-  .creds li:not(:last-child)::after { content: "·"; margin-left: 10px; }
-  .cards { display: grid; gap: 16px; grid-template-columns: 1fr; }
-  .card {
-    border: 1px solid var(--line);
-    border-radius: 14px;
-    padding: 24px;
-    background: #fffdf9;
-    transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
-  }
-  @media (hover: hover) {
-    .card:hover {
-      transform: translateY(-3px);
-      border-color: var(--accent);
-      box-shadow: 0 10px 28px rgba(26, 26, 26, 0.07);
-    }
-  }
-  h1, h3 { text-wrap: balance; }
-  p, dd, li { text-wrap: pretty; }
-  h2::before { content: ""; display: block; width: 28px; height: 2px; background: var(--accent); margin-bottom: 14px; }
-  .motion .reveal { opacity: 0; transform: translateY(16px); transition: opacity .7s ease, transform .7s ease; }
-  .motion .reveal.in { opacity: 1; transform: none; }
-  @media (prefers-reduced-motion: reduce) {
-    .evidence { animation: none; }
-    .card, .tags button { transition: none; }
-    .card:hover { transform: none; }
-  }
-  .card h3 { margin: 0 0 8px; font-size: 1.05rem; line-height: 1.35; }
-  .card p { margin: 0; color: var(--muted); font-size: 0.98rem; }
-  .jobs { list-style: none; margin: 0; padding: 0; }
-  .jobs li { padding: 22px 0; border-top: 1px solid var(--line); }
-  .jobs li:last-child { border-bottom: 1px solid var(--line); }
-  .jobs strong { display: block; margin-bottom: 4px; }
-  .jobs p { color: var(--muted); font-size: 0.98rem; }
-  .jobs p + p { margin-top: 0.6em; }
-  .jobs details { margin-top: 8px; }
-  .jobs summary { padding: 10px 0; color: var(--accent); font-weight: 600; font-size: 0.98rem; cursor: pointer; }
-  .jobs summary::marker { color: var(--accent); }
-  .jobs summary:hover { color: var(--accent-dark); }
-  .jobs summary:focus-visible { outline: 3px solid var(--text); outline-offset: 3px; }
-  .jobs .hide, .jobs details[open] .show { display: none; }
-  .jobs details[open] .hide { display: inline; }
-  .jobs details ul { margin: 6px 0 0; padding-left: 1.2em; color: var(--muted); font-size: 0.98rem; }
-  .jobs details li, .jobs details li:last-child { padding: 0; margin-bottom: 0.6em; border: 0; }
-  .credwrap { margin-top: 24px; }
-  footer { border-top: 1px solid var(--line); }
-  .links { margin-top: 20px; }
-  .links a { display: inline-block; padding: 12px 0; }
-  .copy { margin-top: 40px; color: var(--muted); font-size: 0.9rem; }
-  @media (min-width: 720px) {
-    section, header, footer { padding: 96px 0; }
-    header { padding-top: 128px; }
-    .cards { grid-template-columns: 1fr 1fr; }
-  }
-</style>
-<script>
-  document.documentElement.classList.add("js");
-  if (!matchMedia("(prefers-reduced-motion: reduce)").matches && "IntersectionObserver" in window) {
-    document.documentElement.classList.add("motion");
-  }
-</script>
+<title>Taresa Nephew, AI product manager</title>
+<meta name="description" content="Taresa Nephew is an AI product manager for data, energy and cloud platforms. Career stories from Arcadia, Oracle and Itron, and Save the Noms, a food rescue demo.">
+<meta property="og:title" content="Taresa Nephew, AI product manager">
+<meta property="og:description" content="Old systems, sensitive data, no room for downtime. Career stories and current builds.">
+<meta property="og:image" content="https://taresa.github.io/assets/taresa.jpg">
+<meta property="og:url" content="https://taresa.github.io/">
+<meta name="theme-color" content="#0b0a24">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3ClinearGradient id='g' x1='0' y1='1' x2='1' y2='0'%3E%3Cstop stop-color='%237b4dff'/%3E%3Cstop offset='.55' stop-color='%23ff3d9a'/%3E%3Cstop offset='1' stop-color='%23ffa13d'/%3E%3C/linearGradient%3E%3Crect width='32' height='32' rx='8' fill='url(%23g)'/%3E%3C/svg%3E">
+<link rel="preload" href="assets/fonts/mona-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<script src="main.js" defer></script>
 </head>
 <body>
-<div class="wrap">
+<a class="skip" href="#work">Skip to the work</a>
 
-<header>
-  <h1>Product leader for data, energy, and cloud platforms</h1>
-  <p>I'm Taresa Nephew. I lead products in energy, cloud, and the public sector, where the data is sensitive, the systems are old, and customers can't afford downtime. Most recently I owned Arcadia's customer-facing Energy Intelligence platform, where about 25% of the Fortune 500 track the more than $30 billion in utility bills Arcadia pays for them each year. I've been putting machine learning into products since my Itron days, and today I build and ship with Claude Code, in public.</p>
-  <a class="btn" href="https://github.com/Taresa">See what I'm building</a>
+<nav class="nav" aria-label="Main">
+  <a class="brand" href="#top">Taresa Nephew</a>
+  <div class="navlinks">
+    <a href="#work">Work</a>
+    <a href="#builds">Builds</a>
+    <a href="#about">About</a>
+    <a class="pill" href="https://www.linkedin.com/in/taresa">LinkedIn</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <canvas id="ribbon" aria-hidden="true"></canvas>
+  <div class="wrap hero-grid">
+    <div>
+      <h1>AI products for systems that can't go down.</h1>
+      <p class="lede">I'm Taresa, a product manager for data, energy and cloud platforms. I take products from customer discovery to rollout, and I build with Claude Code in public.</p>
+      <div class="actions">
+        <a class="btn primary" href="#work">See the work</a>
+        <a class="btn" href="assets/taresa-nephew-resume.pdf">Resume (PDF)</a>
+      </div>
+    </div>
+    <figure class="portrait" id="portrait">
+      <img src="assets/taresa.jpg" width="596" height="596" alt="Portrait of Taresa Nephew">
+      <figcaption class="chip c2"><b>$34B</b> in utility bills a year on the platform I owned</figcaption>
+      <figcaption class="chip c1"><b>25%</b> of the Fortune 500 used it</figcaption>
+    </figure>
+  </div>
+  <p class="wrap record">11+ years launching SaaS, cloud and platform products at <span>Arcadia</span>, <span>Oracle</span> and <span>Itron</span>.</p>
 </header>
 
 <main>
-<section aria-labelledby="lead">
-  <h2 id="lead">How I lead</h2>
-  <p>I lead by making the hard trade-offs visible. Good products come from understanding the customer, the system, and the constraints at the same time, then giving teams a clear reason for every decision. I'm a Leadership Spokane graduate and a servant leader at heart: I build teams that grow, not just ship.</p>
-  <div class="tagbox" id="tagbox">
-    <ul class="tags">
-      <li>Servant leadership</li>
-      <li>Customer obsession</li>
-      <li>Systems thinking</li>
-      <li>Clear trade-offs</li>
-      <li>Data-informed decisions</li>
-      <li>Build to learn</li>
-    </ul>
-    <div class="evidence" id="evidence" role="region" aria-label="Evidence" hidden></div>
-  </div>
-  <dl class="proof" id="proof">
-    <dt>Servant leadership</dt>
-    <dd>Leadership Spokane servant leader graduate.</dd>
-    <dt>Customer obsession</dt>
-    <dd>Owned Arcadia's client-facing Energy Intelligence platform and turned customer and account-team feedback into the roadmap.</dd>
-    <dt>Systems thinking</dt>
-    <dd>Brought server, data center, network and product teams together at Oracle Cloud Infrastructure to launch secure, U.S.-resident data facilities for TikTok.</dd>
-    <dt>Clear trade-offs</dt>
-    <dd>Negotiated scope, schedule and customer needs at Itron, and presented program trade-offs to governance boards and executives.</dd>
-    <dt>Data-informed decisions</dt>
-    <dd>Uses SQL and usage data to set priorities. Touchless Managed Provisioning cut tenant provisioning time by 60% and grew platform adoption.</dd>
-    <dt>Build to learn</dt>
-    <dd>Prototyped an AI assistant with Voiceflow and the Gemini API. Now shipping products in public with Claude Code.</dd>
-  </dl>
-</section>
+<section id="work" class="section">
+  <div class="wrap">
+    <h2>Decisions, and what happened next</h2>
 
-<section aria-labelledby="bring">
-  <h2 id="bring">What I bring</h2>
-  <div class="cards">
-    <div class="card">
-      <h3>Product strategy for data and platform products.</h3>
-      <p>Vision, roadmaps, MVPs and PRDs that turn many teams' competing needs into one coherent platform.</p>
-    </div>
-    <div class="card">
-      <h3>Modernizing legacy systems in regulated industries.</h3>
-      <p>Moving decades-old systems forward in energy, cloud security, and public services without breaking what customers depend on.</p>
-    </div>
-    <div class="card">
-      <h3>Technical program delivery at scale.</h3>
-      <p>$10M programs across cloud, SaaS, hardware and firmware, with global teams and executive governance.</p>
-    </div>
-    <div class="card">
-      <h3>Applied AI, from grid edge to Claude Code</h3>
-      <p>Shipped machine-learning products for utilities at Itron. Today I take ideas from requirements to working software with AI, and show teams how to work the same way.</p>
-    </div>
-  </div>
-</section>
+    <article class="story">
+      <div class="copy">
+        <h3>Moved a $34 billion platform with zero customer downtime</h3>
+        <p class="who">Arcadia, formerly ENGIE Impact · Senior Product Manager</p>
+        <p>I owned CAP, the customer-facing Energy Intelligence platform. I migrated it onto Arcadia infrastructure in 4 months, on schedule, and moved Verizon's SharePoint tool in under a month.</p>
+        <p>Then I shipped in-app messaging, the top customer request and CAP's first new feature in two years. Net support tickets fell about 7%.</p>
+      </div>
+      <div class="viz" role="img" aria-label="Customer data flowing from legacy hosting to Arcadia infrastructure in four months with zero downtime">
+        <svg viewBox="0 0 520 340">
+          <g class="box"><rect x="16" y="60" width="150" height="150" rx="16"/><rect x="354" y="60" width="150" height="150" rx="16"/></g>
+          <text x="91" y="142" text-anchor="middle">Legacy home</text><text x="429" y="142" text-anchor="middle">Arcadia</text>
+          <g class="flows"><path d="M166 95C240 95 280 95 354 95"/><path d="M166 135C240 135 280 135 354 135"/><path d="M166 175C240 175 280 175 354 175"/></g>
+          <path class="track" d="M16 270H504"/><path class="fill draw" pathLength="1" d="M16 270H504"/>
+          <text class="dim" x="16" y="305">Month 1</text><text class="dim" x="504" y="305" text-anchor="end">Month 4</text>
+          <text class="big" x="260" y="248" text-anchor="middle">0 downtime</text>
+        </svg>
+      </div>
+    </article>
 
-<section aria-labelledby="exp">
-  <h2 id="exp">Experience</h2>
-  <ul class="jobs">
-    <li>
-      <strong>Arcadia (formerly ENGIE Impact)</strong>
-      <p>Senior Product Manager. Owned the client-facing Energy Intelligence platform, used by about 25% of the Fortune 500 to analyze the more than $30 billion in utility bills Arcadia pays for them each year. Set the vision and roadmap, turned feedback from customers and account teams into clear requirements and user stories, and brought a long-running legacy platform into shape so it kept serving customers through the post-acquisition transition.</p>
-    </li>
-    <li>
-      <strong>Oracle Cloud Infrastructure</strong>
-      <p>Principal Product Manager. Led the program behind secure, U.S.-resident data facilities for TikTok. Touchless Managed Provisioning cut tenant provisioning time by 60%.</p>
-      <details>
-        <summary><span class="show">Show details</span><span class="hide">Hide details</span></summary>
-        <ul>
-          <li>Spearheaded strategic product initiatives for TikTok, launching secure global data analysis facilities, integrating server, data center, network, and product teams to overcome technical challenges, delivering to complex international security requirements.</li>
-          <li>Defined MVPs and authored PRDs for OCI products, aligning customer needs with competitive market intelligence.</li>
-          <li>Drove customer enablement by introducing new OCI features to engineering teams for Touchless Managed Provisioning (TMP), reducing tenant provisioning time by 60% and increasing platform adoption and usage.</li>
-          <li>Delivered weekly executive briefings, surfacing escalations and informing leadership decisions across technical and business domains.</li>
-        </ul>
-      </details>
-    </li>
-    <li>
-      <strong>Itron (energy and utilities)</strong>
-      <p>Senior Technical Program Manager.</p>
-      <p>Launched grid-edge computing, gas metering, and SaaS analytics products, including machine-learning analytics at the grid edge. Roadmaps supported more than $500M in device revenue and $1.3B in network solutions. Led $300M+ in proposals as a go-to-market lead.</p>
-      <details>
-        <summary><span class="show">Show details</span><span class="hide">Hide details</span></summary>
-        <ul>
-          <li>Led cross-functional initiatives to optimize utility system deployments, establishing a readiness framework that improved release efficiency and improved early adopter customer experience.</li>
-          <li>Identified recurring deployment gaps and diplomatically drove process improvements across documentation, training, and release protocols, increasing customer satisfaction and internal go to market velocity.</li>
-          <li>Delivered high-impact product launches across cloud, SaaS, hardware, and firmware domains, including Distributed Intelligence for grid edge computing ($10M dev budget), Gas Intelis Meter ($10M), and Itron Analytics (SaaS).</li>
-          <li>Orchestrated global programs with complex integrations, managing stakeholder expectations and ensuring delivery to scope, schedule, and quality benchmarks.</li>
-          <li>Presented program justifications and escalations to governance boards and executives with clarity and precision, influencing strategic decisions.</li>
-          <li>Led the development of over $300M in RFP responses and solution proposals, translating complex technical offerings into compelling value narratives tailored to diverse customers.</li>
-          <li>Collaborated closely with product management, engineering, and sales to shape go-to-market strategies, aligning messaging with product capabilities, customer pain points, and competitive positioning.</li>
-        </ul>
-      </details>
-    </li>
-  </ul>
-</section>
+    <article class="story flip">
+      <div class="copy">
+        <h3>Chose to buy, then stood up the team</h3>
+        <p class="who">Arcadia · AI bill processing</p>
+        <p>Paper utility bills were keyed in by hand. I ran the make-versus-buy analysis for Bill Processor Next Generation, an AI engine to replace that entry, chose a vendor partner and aligned executive leadership on the roadmap.</p>
+        <p>The projection: 50% lower processing cost and 90% faster processing.</p>
+      </div>
+      <div class="viz" role="img" aria-label="Projected processing cost 50 percent lower and processing time 90 percent lower than manual entry">
+        <svg viewBox="0 0 520 340">
+          <text x="16" y="34">Processing cost</text>
+          <rect class="was" x="16" y="52" width="488" height="30" rx="8"/><rect class="now grow" x="16" y="90" width="244" height="30" rx="8"/>
+          <text x="16" y="182">Processing time</text>
+          <rect class="was" x="16" y="200" width="488" height="30" rx="8"/><rect class="now grow" x="16" y="238" width="49" height="30" rx="8"/>
+          <text class="dim" x="16" y="316">Manual entry (grey) against projected AI engine (color)</text>
+        </svg>
+      </div>
+    </article>
 
-<section aria-labelledby="now">
-  <h2 id="now">Now building</h2>
-  <p>A 12-week build in public: a business analysis toolkit for Claude, a food rescue pickup planner, and a dispatch agent. Every step is on GitHub.</p>
-</section>
+    <article class="story">
+      <div class="copy">
+        <h3>Put a working prototype in front of customers</h3>
+        <p class="who">Arcadia · AI-native client platform</p>
+        <p>With the director of product, I co-built a Claude Code prototype and took it through internal reviews and a customer open house.</p>
+        <p>Their feedback added a full messaging inbox, new navigation and scoped ad hoc reporting, and shaped the V1 scope of the Energy Intelligence Platform. I also led discovery for an AI-native replacement of Verizon's exception management tool through AI governance review and into development.</p>
+      </div>
+      <div class="viz" role="img" aria-label="Loop from prototype to internal review to customer open house to V1 scope">
+        <svg viewBox="0 0 520 340">
+          <path class="track" d="M110 80H410V260H110Z"/><path class="fill draw" pathLength="1" d="M110 80H410V260H110Z"/>
+          <g class="node"><rect x="24" y="52" width="172" height="56" rx="28"/><rect x="324" y="52" width="172" height="56" rx="28"/><rect x="324" y="232" width="172" height="56" rx="28"/><rect x="24" y="232" width="172" height="56" rx="28"/></g>
+          <g text-anchor="middle"><text x="110" y="86">Prototype</text><text x="410" y="86">Reviews</text><text x="410" y="266">Open house</text><text x="110" y="266">V1 scope</text></g>
+        </svg>
+      </div>
+    </article>
 
-<section aria-labelledby="teach">
-  <h2 id="teach">Teaching and speaking</h2>
-  <p>Designed the project management concentration and taught in the Gonzaga University MBA program. Frequent guest speaker on product and project leadership. Guest speaker at Whitworth University, Leadership Spokane, and regional schools and professional groups.</p>
-  <div class="credwrap">
-    <p><strong>Credentials:</strong></p>
-    <ul class="creds">
-      <li>MBA, Gonzaga University</li>
-      <li>PMP</li>
-      <li>ISC2 Certified in Cybersecurity</li>
-    </ul>
+    <article class="story flip">
+      <div class="copy">
+        <h3>Cut tenant provisioning time by 60%</h3>
+        <p class="who">Oracle Cloud Infrastructure · Principal Product Manager</p>
+        <p>I led the design and launch of Touchless Managed Provisioning. It beat its goal and increased platform adoption.</p>
+        <p>I also directed the launch of secure data analysis facilities for TikTok and ByteDance across engineering, product, security and legal, with weekly briefings to the OCI CIO.</p>
+        <details><summary>More from Oracle</summary><ul>
+          <li>Defined the MVP and roadmap for Endpoint Management Platform, a cloud-native replacement for Workspace ONE, feeding six scrum teams.</li>
+          <li>Built the data pipelines and dashboards that drove strategy for both platforms.</li>
+          <li>Wrote PRDs and ROI-based roadmaps for three OCI products.</li>
+        </ul></details>
+      </div>
+      <div class="viz" role="img" aria-label="Tenant provisioning time reduced to 40 percent of its previous length">
+        <svg viewBox="0 0 520 340">
+          <text x="16" y="70">Before</text><rect class="was" x="16" y="88" width="488" height="56" rx="12"/>
+          <text x="16" y="205">With Touchless Managed Provisioning</text><rect class="now grow" x="16" y="223" width="195" height="56" rx="12"/>
+          <text class="big" x="232" y="264">60% less time</text>
+        </svg>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="copy">
+        <h3>Put machine learning at the edge of the grid</h3>
+        <p class="who">Itron · Product and program leadership</p>
+        <p>I delivered launches across cloud, SaaS, hardware and firmware, including Distributed Intelligence for grid-edge computing ($10M development budget), with machine-learning analytics on the edge.</p>
+        <p>Roadmaps supported more than $500M in device revenue and $1.3B in network solutions, and I led over $300M in proposals.</p>
+        <details><summary>More from Itron</summary><ul>
+          <li>Built a readiness framework that improved release efficiency and the early adopter experience.</li>
+          <li>Launched the Gas Intelis meter, Itron Mobile Platform and Itron Analytics.</li>
+          <li>Took program justifications and escalations to governance boards and executives.</li>
+        </ul></details>
+      </div>
+      <div class="viz" role="img" aria-label="Grid network with intelligence running at each edge device">
+        <svg viewBox="0 0 520 340">
+          <g class="flows"><path d="M260 170 90 60"/><path d="M260 170 430 60"/><path d="M260 170 60 210"/><path d="M260 170 460 210"/><path d="M260 170 170 300"/><path d="M260 170 350 300"/></g>
+          <g class="dots"><circle cx="90" cy="60" r="16"/><circle cx="430" cy="60" r="16"/><circle cx="60" cy="210" r="16"/><circle cx="460" cy="210" r="16"/><circle cx="170" cy="300" r="16"/><circle cx="350" cy="300" r="16"/></g>
+          <circle class="hub" cx="260" cy="170" r="48"/><text x="260" y="176" text-anchor="middle">Grid</text>
+        </svg>
+      </div>
+    </article>
   </div>
 </section>
 
-<section aria-labelledby="out">
-  <h2 id="out">Outside of work</h2>
-  <p>Outside of work, I volunteer with several nonprofits and share my home with two dogs and three cats. I'm passionate about houseplants and equally devoted to the fiber arts: I spin, knit, and weave. Turning raw fiber into finished cloth is its own kind of product work, one careful step at a time.</p>
+<section id="builds" class="section builds">
+  <div class="wrap">
+    <h2>Try what I built</h2>
+    <article class="build wide">
+      <p class="status"><i></i>Live demo with sample data</p>
+      <h3>Save the Noms</h3>
+      <p>A food rescue coordination app with three AI features, each with a person in charge. It's an independent portfolio demo, not affiliated with any organization shown.</p>
+      <ul class="flow" aria-label="Pipeline"><li>Posted</li><li>Claimed</li><li>Picked up</li><li>Delivered</li></ul>
+      <div class="actions"><a class="btn primary" href="https://save-the-noms.vercel.app">Open Save the Noms</a><a class="btn" href="https://github.com/Taresa/save-the-noms">View the code</a></div>
+    </article>
+  </div>
+</section>
+
+<section id="about" class="section">
+  <div class="wrap">
+    <h2>How I lead</h2>
+    <p class="intro">I make the hard trade-offs visible. Good products come from understanding the customer, the system and the constraints at the same time, then giving teams a clear reason for every decision. I'm a servant leader: I build teams that grow, not just ship.</p>
+    <div class="lead" id="lead">
+      <div class="lead-item"><h3>Servant leadership</h3><p>Leadership Spokane servant leader graduate.</p></div>
+      <div class="lead-item"><h3>Customer obsession</h3><p>Took a prototype to a customer open house and let the feedback reshape V1 scope.</p></div>
+      <div class="lead-item"><h3>Systems thinking</h3><p>Brought engineering, product, security and legal teams together at Oracle to launch secure data facilities for TikTok.</p></div>
+      <div class="lead-item"><h3>Clear trade-offs</h3><p>Negotiated scope, schedule and customer needs at Itron, and took program trade-offs to governance boards and executives.</p></div>
+      <div class="lead-item"><h3>Data-informed decisions</h3><p>Built the pipelines and dashboards behind Oracle roadmap decisions, and uses SQL and usage data to set priorities.</p></div>
+      <div class="lead-item"><h3>Build to learn</h3><p>Prototyped an AI assistant with Voiceflow and the Gemini API. Now shipping in public with Claude Code.</p></div>
+    </div>
+
+    <div class="two">
+      <div>
+        <h2>Teaching and speaking</h2>
+        <p>I designed the project management concentration and taught in the Gonzaga University MBA program, and ran annual PMP exam preparation classes at Itron. I've spoken at Whitworth University, Leadership Spokane, the Pacific Northwest Purchasing Education Group, Cheney Public Schools and Riverside High School.</p>
+        <ul class="creds" aria-label="Credentials"><li>MBA, Gonzaga</li><li>PMP</li><li>PMI-ACP</li><li>ISC2 Certified in Cybersecurity</li><li>OCI AI Foundations</li><li>Azure Fundamentals</li></ul>
+      </div>
+      <div>
+        <h2>Outside of work</h2>
+        <p>I volunteer with several nonprofits and share my home with two dogs and three cats. I'm passionate about houseplants and equally devoted to the fiber arts: I spin, knit and weave. Turning raw fiber into finished cloth is its own kind of product work, one careful step at a time.</p>
+      </div>
+    </div>
+  </div>
 </section>
 </main>
 
-<footer>
-  <p>Hiring a senior product manager, or need help shipping a product? <a href="https://github.com/Taresa">Follow the build on GitHub</a>.</p>
-  <div class="links"><a href="https://github.com/Taresa">GitHub</a></div>
-  <p class="copy">© 2026 Taresa Nephew</p>
+<footer class="footer">
+  <div class="wrap">
+    <h2>Hiring a product manager for a hard platform?</h2>
+    <div class="actions">
+      <a class="btn primary" href="https://www.linkedin.com/in/taresa">Message me on LinkedIn</a>
+      <a class="btn" href="https://github.com/Taresa">GitHub</a>
+      <a class="btn" href="assets/taresa-nephew-resume.pdf">Resume (PDF)</a>
+    </div>
+    <p class="copyright">© 2026 Taresa Nephew</p>
+  </div>
 </footer>
-
-</div>
-<script>
-(function () {
-  var box = document.getElementById("tagbox");
-  var panel = document.getElementById("evidence");
-  var proof = document.getElementById("proof");
-  if (box && panel && proof) {
-    var texts = [].map.call(proof.querySelectorAll("dd"), function (d) { return d.textContent; });
-    var items = box.querySelectorAll(".tags li");
-    var buttons = [];
-    var pinned = -1;
-    var canHover = matchMedia("(hover: hover)").matches;
-    var show = function (i) {
-      if (i < 0) { panel.hidden = true; panel.textContent = ""; return; }
-      if (panel.textContent !== texts[i]) {
-        panel.textContent = texts[i];
-        panel.style.animation = "none"; panel.offsetWidth; panel.style.animation = "";
-      }
-      panel.hidden = false;
-    };
-    var pin = function (i) {
-      pinned = i;
-      buttons.forEach(function (b, j) { b.setAttribute("aria-expanded", j === i ? "true" : "false"); });
-      show(i);
-    };
-    [].forEach.call(items, function (li, i) {
-      var b = document.createElement("button");
-      b.type = "button";
-      b.textContent = li.textContent;
-      b.setAttribute("aria-expanded", "false");
-      b.setAttribute("aria-controls", "evidence");
-      b.addEventListener("click", function () { pin(pinned === i ? -1 : i); });
-      if (canHover) b.addEventListener("mouseenter", function () { show(i); });
-      li.textContent = "";
-      li.style.cssText = "border:0;padding:0";
-      li.appendChild(b);
-      buttons.push(b);
-    });
-    if (canHover) box.addEventListener("mouseleave", function () { show(pinned); });
-    document.addEventListener("keydown", function (e) {
-      if (e.key === "Escape" && pinned > -1) { var b = buttons[pinned]; pin(-1); b.focus(); }
-    });
-  }
-
-  if (document.documentElement.classList.contains("motion")) {
-    var secs = document.querySelectorAll("main section");
-    var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (en) {
-        if (en.isIntersecting) { en.target.classList.add("in"); io.unobserve(en.target); }
-      });
-    }, { threshold: 0.1 });
-    [].forEach.call(secs, function (s) { s.classList.add("reveal"); io.observe(s); });
-  }
-})();
-</script>
 </body>
 </html>
