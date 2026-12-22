@@ -59,7 +59,6 @@ Visual checks: `.impeccable` launcher (`.../impeccable/4.13.16/skills/impeccable
 ## Photo
 
 The portrait was matted locally with an ONNX model and never uploaded. The scratch scripts were in a temp folder and are not in the repo.
-
 ## Open ideas, none requested
 
 - Add a session 09 entry to the learning log.
