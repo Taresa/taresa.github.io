@@ -8,6 +8,15 @@
         "value": "mona sans",
         "createdAt": "2026-12-21T06:37:44.522Z",
         "reason": "Deliberate face for the dark product-style direction; self-hosted variable font"
+      },
+      {
+        "rule": "marquee",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-22T16:50:11.692Z",
+        "reason": "Requested by the owner: scrolling strip of Itron utilities. Pauses on hover and is static under prefers-reduced-motion."
       }
     ]
   }
