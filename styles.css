@@ -129,13 +129,16 @@ details li { margin-bottom: .5em; }
 .copyright { margin: 96px 0 0; font-size: .9rem; }
 
 .build.wide { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 32px; align-items: center; margin-top: 36px; }
+.build.wide.flip { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); margin-top: 28px; }
+.build.wide.flip .shot { order: -1; }
 .shot { display: block; border-radius: 14px; overflow: hidden; box-shadow: 0 30px 60px -24px rgb(0 0 0 / .75); transition: translate .25s var(--ease); }
 .shot:hover { translate: 0 -3px; }
 .shot:focus-visible { outline: 3px solid var(--cyan); outline-offset: 3px; }
 .shot img { display: block; width: 100%; height: auto; }
 
 @media (max-width: 880px) {
-  .build.wide { grid-template-columns: minmax(0, 1fr); }
+  .build.wide, .build.wide.flip { grid-template-columns: minmax(0, 1fr); }
+  .build.wide.flip .shot { order: 0; }
   .hero { padding-top: 104px; min-height: 0; }
   .hero-grid, .story, .two { grid-template-columns: minmax(0, 1fr); }
   .hero-grid { gap: 64px; }
