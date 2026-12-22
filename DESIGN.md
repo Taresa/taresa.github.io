@@ -20,8 +20,12 @@ rounded: { panel: "24px", pill: "999px" }
 
 Dark indigo product surface with a Stripe-style flowing gradient (cyan, violet, pink, orange).
 
-- The WebGL ribbon belongs to the hero. The footer and the BA Toolkit panel reuse its colors as flat gradients.
+- The WebGL ribbon belongs to the hero. The footer reuses its colors as a flat gradient.
 - Diagrams are inline SVG drawn from real figures. They play once on entering view and show finished without JavaScript or with reduced motion.
 - Elevation is shadow or border, not both, on diagram panels.
-- Company and role sit under each story headline, never above it as a label.
+- Company and role sit under each story headline, never above it as a label. A logo row follows that line: employer logo, then "formerly" or "worked with" labels and client logos.
+- Logos are flat one-color marks (#111111) on light tiles. Utility logos keep their own colors on white tiles with the name beside them.
+- The Itron utilities strip is a slow marquee (64s loop, four copies of the list, three hidden from screen readers). It pauses on hover and becomes a static wrapped grid under reduced motion. Deliberate and recorded in .impeccable/config.json.
+- Project cards are wide two-column articles. Save the Noms puts the screenshot on the right; Mountaineers (`.flip`) puts it on the left.
+- The ownership note in the footer uses the main text color for contrast on the orange gradient.
 - Unfinished work carries a status label.

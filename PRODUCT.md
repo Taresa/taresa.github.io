@@ -25,10 +25,14 @@ Static site served by GitHub Pages at taresa.github.io. Career stories and curre
 ## Capabilities and Constraints
 
 - Figures: the Arcadia platform served 25% of the Fortune 500 and processed $34 billion in utility bills a year.
-- Client and internal project names on the resume (including Verizon and TikTok) are approved for publication.
-- Career history shown: Arcadia, Oracle and Itron only.
-- Contact routes: LinkedIn (https://www.linkedin.com/in/taresa) and GitHub (https://github.com/Taresa). No email address or phone number anywhere, including the downloadable resume.
-- The only project shown is Save the Noms (https://save-the-noms.vercel.app), a portfolio demo with fictional data. Its repository is public: https://github.com/Taresa/save-the-noms.
+- Client and internal project names on the resume (including Verizon, TikTok and ByteDance) are approved for publication.
+- Career history shown: Arcadia (formerly ENGIE Impact), Oracle and Itron. Clients shown beside employers: Verizon with Arcadia and ENGIE Impact; TikTok and ByteDance with Oracle.
+- Utilities shown in the Itron entry, in this order: CenterPoint Energy, Southern California Edison, Pacific Gas and Electric, San Diego Gas and Electric, Glendale Water and Power, Consumers Energy, Los Angeles Department of Water and Power, Sacramento Municipal Utility District. Taresa chose this list.
+- Logos and company names belong to their owners. The footer says so and says they do not imply endorsement. Keep that note.
+- Contact routes: LinkedIn (https://www.linkedin.com/in/taresa) and GitHub (https://github.com/Taresa). No email address or phone number anywhere, including the downloadable resume. LinkedIn and the resume open in a new tab.
+- Two projects are shown, both portfolio demos:
+  - Save the Noms (https://save-the-noms.vercel.app), fictional data. Repository is public: https://github.com/Taresa/save-the-noms. The card has no learning log link.
+  - Mountaineers (https://mountaineers.vercel.app), with a screenshot of its front page.
 
 ## Brand Commitments
 
@@ -38,9 +42,11 @@ First-person, plain and concrete voice. Name: Taresa Nephew.
 
 - Portrait: assets/taresa.jpg
 - Public resume: assets/taresa-nephew-resume.pdf
-- Live demo: Save the Noms
+- Live demos: Save the Noms and Mountaineers
+- Screenshots: assets/save-the-noms-dispatcher.png, assets/mountaineers-home.png
+- Logos: assets/logos/ (see HANDOFF.md for quality notes)
 - Current copy in index.html
-- No testimonials, product screenshots or case-study artifacts. Do not invent them.
+- No testimonials or case-study artifacts. Do not invent them.
 
 ## Product Principles
 
