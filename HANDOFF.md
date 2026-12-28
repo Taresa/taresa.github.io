@@ -1,10 +1,10 @@
 # Handoff
 
-Last updated 2026-12-22. Site: https://taresa.github.io (repo Taresa/taresa.github.io, public).
+Last updated 2026-12-27. Site: https://taresa.github.io (repo Taresa/taresa.github.io, public).
 
 ## State
 
-- Live and current through PR #7. No open PRs.
+- Live and current with the Trailhead Club card (PR #2, merged 2026-12-27). PR numbers restarted after the history rewrite.
 - Static site on GitHub Pages: `index.html`, `styles.css`, `main.js`, `assets/`. No build step.
 - `PRODUCT.md` and `DESIGN.md` were updated on 2026-12-22 to match the live site. `_config.yml` keeps them and this file out of the published site.
 
@@ -54,7 +54,9 @@ Visual checks: `.impeccable` launcher (`.../impeccable/4.13.16/skills/impeccable
 
 - `Taresa/learning-log`: entries `session-01` to `session-08`. Session 08 covers the photo cleanup and Mountaineers. It has no entry for the logos, the utilities strip or the learning log link removal. The site no longer links to the log.
 - `Taresa/save-the-noms`: made public with Taresa's approval.
-- `Taresa/Taresa` (profile README): rewritten to match the site.
+- `Taresa/Taresa` (profile README): matches the site, including Trailhead Club (updated 2026-12-27).
+- `Taresa/mountaineers`: the Trailhead Club demo. It is public and Taresa has decided it stays public. The site and profile link its live demo only.
+- The club's real site is separate work in the Spokane Mountaineers GitHub organization.
 
 ## Photo
 
