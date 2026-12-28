@@ -32,7 +32,7 @@ Static site served by GitHub Pages at taresa.github.io. Career stories and curre
 - Contact routes: LinkedIn (https://www.linkedin.com/in/taresa) and GitHub (https://github.com/Taresa). No email address or phone number anywhere, including the downloadable resume. LinkedIn and the resume open in a new tab.
 - Two projects are shown, both portfolio demos:
   - Save the Noms (https://save-the-noms.vercel.app), fictional data. Repository is public: https://github.com/Taresa/save-the-noms. The card has no learning log link.
-  - Trailhead Club (https://mountaineers.vercel.app), an invented club, with a screenshot of its front page. Live demo link only, no code link.
+  - Trailhead Club (https://mountaineers.vercel.app), an invented club, with a screenshot of its front page. Repository is public: https://github.com/Taresa/mountaineers.
 
 ## Brand Commitments
 
