@@ -12,7 +12,7 @@ Last updated 2026-12-22. Site: https://taresa.github.io (repo Taresa/taresa.gith
 
 - Hero with WebGL ribbon, couch-free portrait, and two metric chips ($34B utility bills processed annually, 25% of the Fortune 500).
 - Five career stories, each with a logo row. Itron has a scrolling strip of eight utilities.
-- Builds: Save the Noms (dispatcher screenshot) and Mountaineers (front page screenshot).
+- Builds: Save the Noms (dispatcher screenshot) and Trailhead Club (front page screenshot, live demo link only).
 - How I lead, Teaching and speaking, Outside of work, footer with the logo ownership note.
 - LinkedIn and resume links open in a new tab.
 

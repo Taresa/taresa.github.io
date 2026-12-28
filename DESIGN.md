@@ -26,6 +26,6 @@ Dark indigo product surface with a Stripe-style flowing gradient (cyan, violet, 
 - Company and role sit under each story headline, never above it as a label. A logo row follows that line: employer logo, then "formerly" or "worked with" labels and client logos.
 - Logos are flat one-color marks (#111111) on light tiles. Utility logos keep their own colors on white tiles with the name beside them.
 - The Itron utilities strip is a slow marquee (64s loop, four copies of the list, three hidden from screen readers). It pauses on hover and becomes a static wrapped grid under reduced motion. Deliberate and recorded in .impeccable/config.json.
-- Project cards are wide two-column articles. Save the Noms puts the screenshot on the right; Mountaineers (`.flip`) puts it on the left.
+- Project cards are wide two-column articles. Save the Noms puts the screenshot on the right; Trailhead Club (`.flip`) puts it on the left.
 - The ownership note in the footer uses the main text color for contrast on the orange gradient.
 - Unfinished work carries a status label.
