@@ -12,7 +12,7 @@ Last updated 2026-12-27. Site: https://taresa.github.io (repo Taresa/taresa.gith
 
 - Hero with WebGL ribbon, couch-free portrait, and two metric chips ($34B utility bills processed annually, 25% of the Fortune 500).
 - Five career stories, each with a logo row. Itron has a scrolling strip of eight utilities.
-- Builds: Save the Noms (dispatcher screenshot) and Trailhead Club (front page screenshot, live demo link only).
+- Builds: Save the Noms (dispatcher screenshot) and Trailhead Club (front page screenshot).
 - How I lead, Teaching and speaking, Outside of work, footer with the logo ownership note.
 - LinkedIn and resume links open in a new tab.
 
@@ -55,7 +55,7 @@ Visual checks: `.impeccable` launcher (`.../impeccable/4.13.16/skills/impeccable
 - `Taresa/learning-log`: entries `session-01` to `session-08`. Session 08 covers the photo cleanup and Mountaineers. It has no entry for the logos, the utilities strip or the learning log link removal. The site no longer links to the log.
 - `Taresa/save-the-noms`: made public with Taresa's approval.
 - `Taresa/Taresa` (profile README): matches the site, including Trailhead Club (updated 2026-12-27).
-- `Taresa/mountaineers`: the Trailhead Club demo. It is public and Taresa has decided it stays public. The site and profile link its live demo only.
+- `Taresa/mountaineers`: the Trailhead Club demo. It is public and Taresa has decided it stays public. The site and profile link its live demo and code.
 - The club's real site is separate work in the Spokane Mountaineers GitHub organization.
 
 ## Photo
