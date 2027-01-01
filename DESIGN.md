@@ -12,7 +12,7 @@ colors:
   cyan: "#35d6ff"
 typography:
   family: "Mona Sans (self-hosted, variable)"
-  display: { size: "clamp(2.7rem, 6.6vw, 5.6rem)", weight: 800, tracking: "-0.038em" }
+  display: { size: "clamp(2.2rem, 4.8vw, 4rem)", weight: 800, tracking: "-0.038em" }
   body: { size: "1.0625rem", lineHeight: 1.65 }
 rounded: { panel: "24px", pill: "999px" }
 ---
